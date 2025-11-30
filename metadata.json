@@ -1,0 +1,5 @@
+{
+  "name": "SynthGen UI",
+  "description": "A streamlined interface for generating synthetic datasets on-demand. Select your model, language, and topics to instantly create and download structured training data.",
+  "requestFramePermissions": []
+}
